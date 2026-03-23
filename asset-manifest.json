@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/begin-router/static/css/main.f855e6bc.css",
+    "main.js": "/begin-router/static/js/main.69e94bf9.js",
+    "static/js/191.a89e8c23.chunk.js": "/begin-router/static/js/191.a89e8c23.chunk.js",
+    "static/js/186.5fc5d77b.chunk.js": "/begin-router/static/js/186.5fc5d77b.chunk.js",
+    "static/js/661.0399b468.chunk.js": "/begin-router/static/js/661.0399b468.chunk.js",
+    "static/js/323.b5906f9f.chunk.js": "/begin-router/static/js/323.b5906f9f.chunk.js",
+    "static/js/551.58b73165.chunk.js": "/begin-router/static/js/551.58b73165.chunk.js",
+    "static/js/169.1071be89.chunk.js": "/begin-router/static/js/169.1071be89.chunk.js",
+    "static/js/130.0adfa48b.chunk.js": "/begin-router/static/js/130.0adfa48b.chunk.js",
+    "static/media/bmw-i4-front-quarter-720x405px.jpg": "/begin-router/static/media/bmw-i4-front-quarter-720x405px.0c79897bfb6ed8ebd82b.jpg",
+    "static/media/jaguar.jpg": "/begin-router/static/media/jaguar.d25834d3f7fc347af02c.jpg",
+    "index.html": "/begin-router/index.html",
+    "main.f855e6bc.css.map": "/begin-router/static/css/main.f855e6bc.css.map",
+    "main.69e94bf9.js.map": "/begin-router/static/js/main.69e94bf9.js.map",
+    "191.a89e8c23.chunk.js.map": "/begin-router/static/js/191.a89e8c23.chunk.js.map",
+    "186.5fc5d77b.chunk.js.map": "/begin-router/static/js/186.5fc5d77b.chunk.js.map",
+    "661.0399b468.chunk.js.map": "/begin-router/static/js/661.0399b468.chunk.js.map",
+    "323.b5906f9f.chunk.js.map": "/begin-router/static/js/323.b5906f9f.chunk.js.map",
+    "551.58b73165.chunk.js.map": "/begin-router/static/js/551.58b73165.chunk.js.map",
+    "169.1071be89.chunk.js.map": "/begin-router/static/js/169.1071be89.chunk.js.map",
+    "130.0adfa48b.chunk.js.map": "/begin-router/static/js/130.0adfa48b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.69e94bf9.js"
+  ]
+}

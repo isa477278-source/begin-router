@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[191],{482(e,i,r){r.r(i),r.d(i,{default:()=>b});r(43);const s=r.p+"static/media/bmw-i4-front-quarter-720x405px.0c79897bfb6ed8ebd82b.jpg";var t=r(579);const b=()=>(0,t.jsxs)("div",{children:[(0,t.jsx)("h2",{children:"BMW"}),(0,t.jsx)("img",{style:{width:"400px",height:"210px",borderRadius:"40px"},src:s,alt:"bmw"})]})}}]);
+//# sourceMappingURL=191.a89e8c23.chunk.js.map

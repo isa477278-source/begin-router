@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[551],{551(e,l,i){i.r(l),i.d(l,{default:()=>r});i(43);var s=i(847),c=i(579);const r=()=>(0,c.jsxs)("div",{children:["Welcome",(0,c.jsxs)("ul",{children:[(0,c.jsx)("li",{children:(0,c.jsx)(s.N_,{to:"/welcome/page1",children:"Page 1"})}),(0,c.jsx)("li",{children:(0,c.jsx)(s.N_,{to:"/welcome/page2",children:"Page 2"})})]})]})}}]);
+//# sourceMappingURL=551.58b73165.chunk.js.map

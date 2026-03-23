@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[661],{708(a,s,e){e.r(s),e.d(s,{default:()=>t});e(43);const i=e.p+"static/media/jaguar.d25834d3f7fc347af02c.jpg";var r=e(579);const t=()=>(0,r.jsxs)("div",{children:[(0,r.jsx)("h2",{children:"Jguar"}),(0,r.jsx)("img",{style:{width:"400px",height:"210px"},src:i,alt:"jaguar"})]})}}]);
+//# sourceMappingURL=661.0399b468.chunk.js.map
